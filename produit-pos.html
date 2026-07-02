@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Point de vente (POS) et ventes omnicanal - GoCRM</title>
+  <meta name="description" content="Système POS intégré, gestion des commandes et canaux de vente omnicanal pour PME marocaines. Synchronisation des ventes et journal." />
+  <meta name="keywords" content="logiciel POS Maroc, ventes omnicanal, liste de commandes, remises commerciales" />
+  <link rel="canonical" href="https://gocrm.ma/produit-pos.html" />
+  <meta property="og:title" content="Point de vente (POS) et ventes omnicanal - GoCRM" />
+  <meta property="og:description" content="Caisse tactile, commandes omnicanal et journal des ventes synchronisé." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"GoCRM POS fonctionne-t-il hors connexion ?","acceptedAnswer":{"@type":"Answer","text":"Oui, le mode hors-ligne enregistre les ventes localement et les synchronise dès le retour de la connexion Internet."}},
+      {"@type":"Question","name":"Peut-on gérer plusieurs caisses ?","acceptedAnswer":{"@type":"Answer","text":"Oui, chaque point de vente peut abriter plusieurs caisses, chacune avec son opérateur, son fonds de caisse et sa clôture journalière."}}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html" class="brand" aria-label="Accueil GoCRM">
+          <img src="assets/logo.png" alt="Logo GoCRM" class="brand__logo" />
+          <div>
+            <div class="brand__name">Go<span class="accent">CRM</span></div>
+            <div class="brand__tag">Manage Grow Succeed</div>
+          </div>
+        </a>
+        <ul class="nav__menu" id="primary-menu">
+          <li class="nav__item">
+            <a href="produit.html" class="nav__link">Produit <span class="caret">▾</span></a>
+            <div class="nav__dropdown" role="menu">
+              <a href="produit.html"><strong>Vue d'ensemble</strong><span>Toute la plateforme</span></a>
+              <a href="produit-facturation.html"><strong>Facturation</strong><span>Devis, factures, e-invoice</span></a>
+              <a href="produit-inventaire.html"><strong>Inventaire</strong><span>Stocks &amp; dépôts</span></a>
+              <a href="produit-pos.html"><strong>Ventes &amp; POS</strong><span>Caisse omnicanale</span></a>
+              <a href="produit-affiliation.html"><strong>Affiliation</strong><span>Commissions &amp; referrals</span></a>
+              <a href="produit-portail-client.html"><strong>Portail client</strong><span>Tickets &amp; support</span></a>
+            </div>
+          </li>
+          <li class="nav__item"><a href="tarifs.html" class="nav__link">Tarifs</a></li>
+          <li class="nav__item"><a href="a-propos.html" class="nav__link">À propos</a></li>
+          <li class="nav__item"><a href="blog.html" class="nav__link">Blog</a></li>
+          <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+          <li class="nav__actions">
+            <a href="contact.html" class="btn btn--ghost">Se connecter</a>
+            <a href="contact.html?demo=1" class="btn btn--primary">Essai gratuit</a>
+          </li>
+        </ul>
+        <button class="nav__toggle" aria-label="Ouvrir le menu" aria-controls="primary-menu" aria-expanded="false"><span></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Accueil</a><span class="sep">/</span><a href="produit.html">Produit</a><span class="sep">/</span><span>Ventes &amp; POS</span></div>
+        <span class="eyebrow">Module Ventes &amp; POS</span>
+        <h1>POS et ventes omnicanal</h1>
+        <p>Encaissez en magasin, sur marketplace et en ligne avec une caisse tactile unifiée. Gestion des commandes, remises commerciales et journal des ventes synchronisé en temps réel avec votre stock et votre comptabilité.</p>
+        <div class="hero__cta">
+          <a href="contact.html?demo=1" class="btn btn--primary btn--lg">Demander une démo <span class="arrow">→</span></a>
+          <a href="produit-affiliation.html" class="btn btn--outline-white btn--lg">Module Affiliation</a>
+        </div>
+      </div>
+    </section>
+
+    <nav class="module-nav" aria-label="Modules">
+      <div class="container">
+        <ul>
+          <li><a href="produit.html">Vue d'ensemble</a></li>
+          <li><a href="produit-facturation.html">Facturation</a></li>
+          <li><a href="produit-inventaire.html">Inventaire</a></li>
+          <li><a href="produit-pos.html" aria-current="page">Ventes &amp; POS</a></li>
+          <li><a href="produit-affiliation.html">Affiliation</a></li>
+          <li><a href="produit-portail-client.html">Portail client</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- POS FEATURES -->
+    <section class="section">
+      <div class="container">
+        <div class="split">
+          <div class="split__media">
+            <div style="background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding: var(--s-5); box-shadow: var(--shadow-sm);">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: var(--s-4);">
+                <strong style="color:var(--navy); font-size:1.05rem;">Caisse N°1 — Atlas</strong>
+                <span class="tag">Ouverte</span>
+              </div>
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom: var(--s-4);">
+                <div style="background:var(--off-white); border-radius:8px; padding:14px; text-align:center;"><div style="font-size:0.78rem; color:var(--muted);">Articles</div><div style="font-weight:800; color:var(--navy); font-size:1.3rem;">7</div></div>
+                <div style="background:var(--off-white); border-radius:8px; padding:14px; text-align:center;"><div style="font-size:0.78rem; color:var(--muted);">Total TTC</div><div style="font-weight:800; color:var(--orange); font-size:1.3rem;">1 247 MAD</div></div>
+              </div>
+              <div style="border-top:1px solid var(--line); padding-top: var(--s-3);">
+                <div style="display:flex; justify-content:space-between; padding:6px 0; font-size:0.93rem;"><span>Chemise lin X2</span><span style="color:var(--navy);">680 MAD</span></div>
+                <div style="display:flex; justify-content:space-between; padding:6px 0; font-size:0.93rem;"><span>Pantalon X1</span><span style="color:var(--navy);">390 MAD</span></div>
+                <div style="display:flex; justify-content:space-between; padding:6px 0; font-size:0.93rem;"><span>Cravate X4</span><span style="color:var(--navy);">280 MAD</span></div>
+                <div style="display:flex; justify-content:space-between; padding:6px 0; font-size:0.93rem; color:var(--orange);"><span>Remise fidélité</span><span>−103 MAD</span></div>
+              </div>
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top: var(--s-4);">
+                <button class="btn btn--ghost btn--block">Annuler</button>
+                <button class="btn btn--primary btn--block">Encaisser</button>
+              </div>
+            </div>
+          </div>
+          <div>
+            <span class="eyebrow">Caisse tactile moderne</span>
+            <h2>Une caisse pensée pour la rapidité</h2>
+            <p class="lead">L'interface POS de GoCRM est conçue pour encaisser vite, même en heure de pointe. Recherche produit par SKU ou code-barres, favoris par vendeur, paiements fractionnés et remises en un geste.</p>
+            <ul class="feature-list">
+              <li><strong>Recherche instantanée</strong> — par nom, SKU, code-barres ou photo produit.</li>
+              <li><strong>Favoris vendeur</strong> — raccourcis personnalisables par utilisateur.</li>
+              <li><strong>Paiements fractionnés</strong> — espèces + carte + ticket restaurant.</li>
+              <li><strong>Remises &amp; promotions</strong> — par article, par panier ou par client fidèle.</li>
+              <li><strong>Mode hors-ligne</strong> — continuez à encaisser, sync auto au retour réseau.</li>
+              <li><strong>Clôture de caisse</strong> — fond, écarts et journal Z en un clic.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORDER MANAGEMENT -->
+    <section class="section section--grey">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Gestion des commandes</span>
+          <h2>De la commande à la livraison, tout est tracé</h2>
+          <p>Liste de commandes unifiée quel que soit le canal d'origine, avec statuts synchronisés et workflow de préparation.</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="card">
+            <div class="card__icon">🛒</div>
+            <h3>Nouvelle</h3>
+            <p>Commande créée en magasin, en ligne ou via un appel téléphonique. Statut initial avant validation.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">✓</div>
+            <h3>Validée</h3>
+            <p>Stock vérifié, paiement confirmé. La commande entre en phase de préparation logistique.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">📦</div>
+            <h3>Préparée</h3>
+            <p>Bon de préparation généré, colisage effectué, étiquette transporteur imprimée automatiquement.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">🚚</div>
+            <h3>Livrée</h3>
+            <p>Confirmation de réception, déclenchement de la facture et mise à jour du stock comptable.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- OMNICHANNEL -->
+    <section class="section">
+      <div class="container">
+        <div class="split">
+          <div>
+            <span class="eyebrow">Omnicanal</span>
+            <h2>Tous vos canaux de vente au même endroit</h2>
+            <p class="lead">Que vous vendiez en magasin, sur votre site e-commerce, sur une marketplace ou par téléphone, GoCRM consolide toutes vos commandes dans une seule liste unifiée. Le stock se décrémente en temps réel, peu importe le canal d'origine.</p>
+            <p>Chaque canal dispose de ses propres règles (prix, promotions, délais) mais l'ensemble reste pilotable depuis une interface unique. Vous évitez les surventes, vous gardez une vision claire de votre chiffre d'affaires par canal et vous décloisonnez votre activité.</p>
+            <h3 style="margin-top: var(--s-5); margin-bottom: var(--s-3);">Canaux pris en charge</h3>
+            <div class="grid grid-2" style="gap: 12px;">
+              <div style="display:flex; align-items:center; gap:10px; padding:12px; background:var(--off-white); border-radius:var(--radius-sm);"><span style="font-size:1.2rem;">🏪</span><strong style="font-size:0.93rem;">Magasin physique</strong></div>
+              <div style="display:flex; align-items:center; gap:10px; padding:12px; background:var(--off-white); border-radius:var(--radius-sm);"><span style="font-size:1.2rem;">🌐</span><strong style="font-size:0.93rem;">Site e-commerce</strong></div>
+              <div style="display:flex; align-items:center; gap:10px; padding:12px; background:var(--off-white); border-radius:var(--radius-sm);"><span style="font-size:1.2rem;">📱</span><strong style="font-size:0.93rem;">Marketplace</strong></div>
+              <div style="display:flex; align-items:center; gap:10px; padding:12px; background:var(--off-white); border-radius:var(--radius-sm);"><span style="font-size:1.2rem;">📞</span><strong style="font-size:0.93rem;">Vente téléphonique</strong></div>
+              <div style="display:flex; align-items:center; gap:10px; padding:12px; background:var(--off-white); border-radius:var(--radius-sm);"><span style="font-size:1.2rem;">🤝</span><strong style="font-size:0.93rem;">Affiliés &amp; revendeurs</strong></div>
+              <div style="display:flex; align-items:center; gap:10px; padding:12px; background:var(--off-white); border-radius:var(--radius-sm);"><span style="font-size:1.2rem;">🍽</span><strong style="font-size:0.93rem;">Restauration</strong></div>
+            </div>
+          </div>
+          <div class="split__media">
+            <h3 style="margin-bottom: var(--s-4);">Journal des ventes</h3>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              <div style="background:#fff; border-left:3px solid var(--success); padding:10px 14px; border-radius:6px; display:flex; justify-content:space-between; font-size:0.9rem;"><span>14:32 — Vente magasin (CB)</span><strong style="color:var(--navy);">1 247 MAD</strong></div>
+              <div style="background:#fff; border-left:3px solid var(--success); padding:10px 14px; border-radius:6px; display:flex; justify-content:space-between; font-size:0.9rem;"><span>14:18 — Vente web (PayPal)</span><strong style="color:var(--navy);">890 MAD</strong></div>
+              <div style="background:#fff; border-left:3px solid var(--orange); padding:10px 14px; border-radius:6px; display:flex; justify-content:space-between; font-size:0.9rem;"><span>13:55 — Vente affilié (crédit)</span><strong style="color:var(--navy);">2 350 MAD</strong></div>
+              <div style="background:#fff; border-left:3px solid var(--success); padding:10px 14px; border-radius:6px; display:flex; justify-content:space-between; font-size:0.9rem;"><span>13:42 — Vente téléphone (espèces)</span><strong style="color:var(--navy);">560 MAD</strong></div>
+              <div style="background:#fff; border-left:3px solid var(--success); padding:10px 14px; border-radius:6px; display:flex; justify-content:space-between; font-size:0.9rem;"><span>13:21 — Marketplace (Avito)</span><strong style="color:var(--navy);">1 120 MAD</strong></div>
+              <div style="background:var(--off-white); padding:12px 14px; border-radius:6px; display:flex; justify-content:space-between; font-size:0.9rem; font-weight:700; color:var(--navy);"><span>Total journée</span><span>6 167 MAD</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- USE CASES -->
+    <section class="section section--grey">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Cas d'usage</span>
+          <h2>GoCRM POS pour chaque métier</h2>
+        </div>
+        <div class="grid grid-2">
+          <article class="card">
+            <div class="card__icon">👕</div>
+            <h3>Retail &amp; mode</h3>
+            <p>Encaissement rapide, gestion des tailles/couleurs, retours clients, fidélité et remises vendeurs. Idéal pour le prêt-à-porter, la cosmétique, l'électronique et la décoration. Les boutiques multi-marques apprécient la gestion séparée des collections par marque.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">🍽</div>
+            <h3>Restauration</h3>
+            <p>Caisse rapide avec gestion des tables, encaissement fractionné, menu du jour, plats à emporter et service en salle. Clôture de caisse en fin de service avec écarts et pourboires. Idéal pour restaurants, cafés et fast-food.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions sur le POS</h2>
+        </div>
+        <div class="faq">
+          <details class="faq__item">
+            <summary class="faq__q">GoCRM POS fonctionne-t-il hors connexion ?<span class="icon">+</span></summary>
+            <div class="faq__a">Oui. Le mode hors-ligne enregistre les ventes localement et les synchronise automatiquement dès le retour de la connexion Internet. Idéal pour les zones à couverture instable ou les événements éphémères.</div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Peut-on gérer plusieurs caisses ?<span class="icon">+</span></summary>
+            <div class="faq__a">Oui. Chaque point de vente peut abriter plusieurs caisses, chacune avec son opérateur, son fonds de caisse et sa clôture journalière. Vous disposez d'une vue consolidée par magasin et par caisse.</div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Quels terminaux de paiement sont compatibles ?<span class="icon">+</span></summary>
+            <div class="faq__a">GoCRM s'intègre aux principaux TPE du marché marocain (HPS, Sahm, terminaux bancaires agresso). L'encaissement carte déclenche automatiquement l'enregistrement de la vente côté logiciel.</div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Le POS fonctionne-t-il sur tablette ?<span class="icon">+</span></summary>
+            <div class="faq__a">Oui, le POS est accessible depuis n'importe quel navigateur moderne : ordinateur, tablette iPad/Android, smartphone. Aucune installation logicielle requise, simplement une connexion Internet.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Modernisez votre point de vente</h2>
+          <p>Une caisse intuitive, des ventes synchronisées et un journal clair. Testez le POS GoCRM en démo gratuite.</p>
+          <div class="hero__cta">
+            <a href="contact.html?demo=1" class="btn btn--primary btn--lg">Demander une démo <span class="arrow">→</span></a>
+            <a href="produit-affiliation.html" class="btn btn--outline-white btn--lg">Module Affiliation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" aria-label="Accueil GoCRM">
+            <img src="assets/logo.png" alt="Logo GoCRM" class="brand__logo" />
+            <div>
+              <div class="brand__name">Go<span class="accent">CRM</span></div>
+              <div class="brand__tag">Manage Grow Succeed</div>
+            </div>
+          </a>
+          <p>La plateforme CRM &amp; ERP tout-en-un pour PME, TPE et freelances francophones. Centralisez, automatisez, grandissez.</p>
+          <div class="social" aria-label="Réseaux sociaux">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Produit</h4>
+          <ul>
+            <li><a href="produit.html">Vue d'ensemble</a></li>
+            <li><a href="produit-facturation.html">Facturation</a></li>
+            <li><a href="produit-inventaire.html">Inventaire</a></li>
+            <li><a href="produit-pos.html">Ventes &amp; POS</a></li>
+            <li><a href="produit-affiliation.html">Affiliation</a></li>
+            <li><a href="produit-portail-client.html">Portail client</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Entreprise</h4>
+          <ul>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="tarifs.html">Tarifs</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html?demo=1">Demander une démo</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>Casablanca, Maroc</li>
+            <li><a href="mailto:contact@gocrm.ma">contact@gocrm.ma</a></li>
+            <li><a href="tel:+212522000000">+212 5 22 00 00 00</a></li>
+            <li>Lun – Sam, 9h – 19h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> GoCRM. Tous droits réservés.</span>
+        <span><a href="#" style="color:#8E9AB8;">Mentions légales</a> · <a href="#" style="color:#8E9AB8;">Confidentialité</a> · <a href="#" style="color:#8E9AB8;">CGV</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

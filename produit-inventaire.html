@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestion d'inventaire SaaS pour PME - GoCRM</title>
+  <meta name="description" content="Suivez stocks, bons de réception/exportation, listes de colisage et historiques de dépôt avec le module inventaire de GoCRM." />
+  <meta name="keywords" content="gestion inventaire SaaS, bons de réception, gestion des dépôts, ajustements stock" />
+  <link rel="canonical" href="https://gocrm.ma/produit-inventaire.html" />
+  <meta property="og:title" content="Gestion d'inventaire SaaS pour PME - GoCRM" />
+  <meta property="og:description" content="Stocks, multi-dépôts, colisage, ajustements et historique complet pour PME." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"GoCRM gère-t-il le multi-dépôts ?","acceptedAnswer":{"@type":"Answer","text":"Oui, le plan Business supporte plusieurs dépôts avec transferts inter-dépôts, et le plan Entreprise permet un nombre illimité de dépôts."}},
+      {"@type":"Question","name":"Peut-on suivre les pertes et casses ?","acceptedAnswer":{"@type":"Answer","text":"Oui, les ajustements de stock permettent de tracer les pertes, casses, vols présumés et écarts d'inventaire avec motif et pièce justificative."}}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html" class="brand" aria-label="Accueil GoCRM">
+          <img src="assets/logo.png" alt="Logo GoCRM" class="brand__logo" />
+          <div>
+            <div class="brand__name">Go<span class="accent">CRM</span></div>
+            <div class="brand__tag">Manage Grow Succeed</div>
+          </div>
+        </a>
+        <ul class="nav__menu" id="primary-menu">
+          <li class="nav__item">
+            <a href="produit.html" class="nav__link">Produit <span class="caret">▾</span></a>
+            <div class="nav__dropdown" role="menu">
+              <a href="produit.html"><strong>Vue d'ensemble</strong><span>Toute la plateforme</span></a>
+              <a href="produit-facturation.html"><strong>Facturation</strong><span>Devis, factures, e-invoice</span></a>
+              <a href="produit-inventaire.html"><strong>Inventaire</strong><span>Stocks &amp; dépôts</span></a>
+              <a href="produit-pos.html"><strong>Ventes &amp; POS</strong><span>Caisse omnicanale</span></a>
+              <a href="produit-affiliation.html"><strong>Affiliation</strong><span>Commissions &amp; referrals</span></a>
+              <a href="produit-portail-client.html"><strong>Portail client</strong><span>Tickets &amp; support</span></a>
+            </div>
+          </li>
+          <li class="nav__item"><a href="tarifs.html" class="nav__link">Tarifs</a></li>
+          <li class="nav__item"><a href="a-propos.html" class="nav__link">À propos</a></li>
+          <li class="nav__item"><a href="blog.html" class="nav__link">Blog</a></li>
+          <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+          <li class="nav__actions">
+            <a href="contact.html" class="btn btn--ghost">Se connecter</a>
+            <a href="contact.html?demo=1" class="btn btn--primary">Essai gratuit</a>
+          </li>
+        </ul>
+        <button class="nav__toggle" aria-label="Ouvrir le menu" aria-controls="primary-menu" aria-expanded="false"><span></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Accueil</a><span class="sep">/</span><a href="produit.html">Produit</a><span class="sep">/</span><span>Inventaire</span></div>
+        <span class="eyebrow">Module Inventaire</span>
+        <h1>Gestion d'inventaire complète</h1>
+        <p>Pilotez vos stocks, vos bons de réception et d'exportation, vos listes de colisage et vos ajustements depuis une interface unique. Multi-dépôts, historique complet et alertes de réapprovisionnement intelligentes.</p>
+        <div class="hero__cta">
+          <a href="contact.html?demo=1" class="btn btn--primary btn--lg">Demander une démo <span class="arrow">→</span></a>
+          <a href="produit-pos.html" class="btn btn--outline-white btn--lg">Voir le module POS</a>
+        </div>
+      </div>
+    </section>
+
+    <nav class="module-nav" aria-label="Modules">
+      <div class="container">
+        <ul>
+          <li><a href="produit.html">Vue d'ensemble</a></li>
+          <li><a href="produit-facturation.html">Facturation</a></li>
+          <li><a href="produit-inventaire.html" aria-current="page">Inventaire</a></li>
+          <li><a href="produit-pos.html">Ventes &amp; POS</a></li>
+          <li><a href="produit-affiliation.html">Affiliation</a></li>
+          <li><a href="produit-portail-client.html">Portail client</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- FEATURES -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Fonctionnalités</span>
+          <h2>Tout ce qu'il faut pour piloter vos stocks</h2>
+          <p>Que vous gériez un dépôt unique ou un réseau multi-sites, GoCRM vous donne une vision temps réel de vos articles, mouvements et écarts.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card">
+            <div class="card__icon">📋</div>
+            <h3>Articles &amp; références</h3>
+            <p>Créez des fiches articles riches (SKU, code-barres, photos, dimensions, poids, prix d'achat/vente, seuil d'alerte). Variantes par taille, couleur, lot.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">📥</div>
+            <h3>Bons de réception</h3>
+            <p>Enregistrez les entrées stock liées à vos commandes fournisseurs. Contrôle qualité, écart livré/commandé et validation en deux étapes.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">📤</div>
+            <h3>Bons d'exportation</h3>
+            <p>Tracez chaque sortie de stock : vente, transfert, échantillon, retour fournisseur. Liens directs avec les commandes et factures correspondantes.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">📦</div>
+            <h3>Listes de colisage</h3>
+            <p>Générez automatiquement les listes de colisage par expédition, avec QR codes, contenu détaillé et poids total. Prêtes pour vos transporteurs.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">⚖</div>
+            <h3>Ajustements &amp; pertes</h3>
+            <p>Corrigez les écarts d'inventaire avec motif (casse, vol, péremption, erreur de saisie). Chaque ajustement est tracé et justifiable.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">🏢</div>
+            <h3>Multi-dépôts</h3>
+            <p>Gérez plusieurs dépôts physiques avec transferts inter-sites, états de stock par dépôt et règles d'affectation automatique des commandes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- USE CASE -->
+    <section class="section section--grey">
+      <div class="container">
+        <div class="split">
+          <div>
+            <span class="eyebrow">Cas client retail</span>
+            <h2>Une enseigne de 3 magasins synchronise ses stocks en temps réel</h2>
+            <p class="lead">Une PME marocaine de prêt-à-porter gère trois points de vente à Casablanca, Rabat et Marrakech. Avant GoCRM, les stocks étaient tenus sur Excel et les transferts inter-boutiques prenaient deux jours de paperwork.</p>
+            <p>Avec GoCRM, chaque vente en caisse décrémente automatiquement le stock du magasin concerné. Les transferts entre boutiques se font via un bon d'exportation et un bon de réception associés, validés en quelques minutes depuis un smartphone. Les ruptures sur les tailles fortes sont anticipées grâce aux alertes de réapprovisionnement paramétrées par seuil.</p>
+            <ul class="feature-list mt-4">
+              <li><strong>−72 %</strong> de temps passé à la gestion des transferts inter-boutiques.</li>
+              <li><strong>−54 %</strong> de ruptures de stock sur les produits à forte rotation.</li>
+              <li><strong>+18 %</strong> de marge grâce à un réapprovisionnement mieux calibré.</li>
+            </ul>
+          </div>
+          <div class="split__media">
+            <h3 style="margin-bottom: var(--s-4);">Stock par dépôt</h3>
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <div style="background:#fff; border:1px solid var(--line); border-radius:var(--radius-sm); padding:14px 16px;">
+                <div style="display:flex; justify-content:space-between; margin-bottom:6px;"><strong style="color:var(--navy);">Casablanca</strong><span class="tag">1 248 réf.</span></div>
+                <div style="height:8px; background:var(--off-white); border-radius:4px; overflow:hidden;"><div style="width:78%; height:100%; background:var(--orange);"></div></div>
+                <div style="font-size:0.78rem; color:var(--muted); margin-top:4px;">78 % en stock, 22 % sous le seuil</div>
+              </div>
+              <div style="background:#fff; border:1px solid var(--line); border-radius:var(--radius-sm); padding:14px 16px;">
+                <div style="display:flex; justify-content:space-between; margin-bottom:6px;"><strong style="color:var(--navy);">Rabat</strong><span class="tag">892 réf.</span></div>
+                <div style="height:8px; background:var(--off-white); border-radius:4px; overflow:hidden;"><div style="width:62%; height:100%; background:var(--orange);"></div></div>
+                <div style="font-size:0.78rem; color:var(--muted); margin-top:4px;">62 % en stock, 38 % sous le seuil</div>
+              </div>
+              <div style="background:#fff; border:1px solid var(--line); border-radius:var(--radius-sm); padding:14px 16px;">
+                <div style="display:flex; justify-content:space-between; margin-bottom:6px;"><strong style="color:var(--navy);">Marrakech</strong><span class="tag">654 réf.</span></div>
+                <div style="height:8px; background:var(--off-white); border-radius:4px; overflow:hidden;"><div style="width:45%; height:100%; background:var(--orange);"></div></div>
+                <div style="font-size:0.78rem; color:var(--muted); margin-top:4px;">45 % en stock, 55 % sous le seuil</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KPIs -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Résultats mesurables</span>
+          <h2>Les KPIs que vous améliorez avec GoCRM</h2>
+        </div>
+        <div class="kpi-grid">
+          <div class="kpi"><b>−54 %</b><span>ruptures de stock</span></div>
+          <div class="kpi"><b>−63 %</b><span>pertes &amp; casses</span></div>
+          <div class="kpi"><b>+22 %</b><span>rotation des stocks</span></div>
+          <div class="kpi"><b>2 h</b><span>économies / semaine</span></div>
+        </div>
+        <p class="text-center mt-5" style="color:var(--muted);">Moyennes observées chez les PME retail après 6 mois d'utilisation du module Inventaire.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--grey">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions sur la gestion d'inventaire</h2>
+        </div>
+        <div class="faq">
+          <details class="faq__item">
+            <summary class="faq__q">GoCRM gère-t-il le multi-dépôts ?<span class="icon">+</span></summary>
+            <div class="faq__a">Oui. Le plan Business supporte plusieurs dépôts avec transferts inter-dépôts documentés (bon d'exportation + bon de réception associé). Le plan Entreprise permet un nombre illimité de dépôts, avec règles d'affectation automatique des commandes selon la proximité géographique.</div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Peut-on suivre les pertes et casses ?<span class="icon">+</span></summary>
+            <div class="faq__a">Oui. Les ajustements de stock permettent de tracer chaque perte, casse, vol présumé ou écart d'inventaire avec un motif obligatoire et une pièce justificative (photo, rapport). Ces données alimentent un rapport dédié pour votre comptable et votre assurance.</div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Les ventes en caisse décrémentent-elles le stock ?<span class="icon">+</span></summary>
+            <div class="faq__a">Oui, c'est automatique. Chaque vente passée au POS décrémente le stock du dépôt rattaché à la caisse. Aucune intervention manuelle n'est requise, ce qui élimine les écarts entre ventes enregistrées et stock réel.</div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Existe-t-il un système d'alerte de réapprovisionnement ?<span class="icon">+</span></summary>
+            <div class="faq__a">Oui. Vous définissez un seuil d'alerte par article (et par dépôt). Lorsque le stock descend sous ce seuil, GoCRM notifie automatiquement le responsable des achats et peut pré-remplir un brouillon de commande fournisseur.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Reprenez le contrôle de vos stocks</h2>
+          <p>Visualisez vos stocks en temps réel, automatisez les réapprovisionnements et réduisez vos pertes. Démo personnalisée de 30 minutes.</p>
+          <div class="hero__cta">
+            <a href="contact.html?demo=1" class="btn btn--primary btn--lg">Demander une démo <span class="arrow">→</span></a>
+            <a href="produit-pos.html" class="btn btn--outline-white btn--lg">Module POS</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" aria-label="Accueil GoCRM">
+            <img src="assets/logo.png" alt="Logo GoCRM" class="brand__logo" />
+            <div>
+              <div class="brand__name">Go<span class="accent">CRM</span></div>
+              <div class="brand__tag">Manage Grow Succeed</div>
+            </div>
+          </a>
+          <p>La plateforme CRM &amp; ERP tout-en-un pour PME, TPE et freelances francophones. Centralisez, automatisez, grandissez.</p>
+          <div class="social" aria-label="Réseaux sociaux">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Produit</h4>
+          <ul>
+            <li><a href="produit.html">Vue d'ensemble</a></li>
+            <li><a href="produit-facturation.html">Facturation</a></li>
+            <li><a href="produit-inventaire.html">Inventaire</a></li>
+            <li><a href="produit-pos.html">Ventes &amp; POS</a></li>
+            <li><a href="produit-affiliation.html">Affiliation</a></li>
+            <li><a href="produit-portail-client.html">Portail client</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Entreprise</h4>
+          <ul>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="tarifs.html">Tarifs</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html?demo=1">Demander une démo</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>Casablanca, Maroc</li>
+            <li><a href="mailto:contact@gocrm.ma">contact@gocrm.ma</a></li>
+            <li><a href="tel:+212522000000">+212 5 22 00 00 00</a></li>
+            <li>Lun – Sam, 9h – 19h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> GoCRM. Tous droits réservés.</span>
+        <span><a href="#" style="color:#8E9AB8;">Mentions légales</a> · <a href="#" style="color:#8E9AB8;">Confidentialité</a> · <a href="#" style="color:#8E9AB8;">CGV</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

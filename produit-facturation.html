@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facturation pour PME au Maroc - GoCRM</title>
+  <meta name="description" content="Gérez devis, factures (statuts), notes de crédit et e-invoices avec GoCRM. Exportez en PDF/CSV et suivez les paiements en temps réel." />
+  <meta name="keywords" content="logiciel facturation pour PME Maroc, factures impayées, e-invoice, export PDF/CSV" />
+  <link rel="canonical" href="https://gocrm.ma/produit-facturation.html" />
+  <meta property="og:title" content="Facturation pour PME au Maroc - GoCRM" />
+  <meta property="og:description" content="Devis, factures, e-invoice et suivi des paiements pour PME marocaines." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- JSON-LD FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"GoCRM gère-t-il la TVA marocaine ?","acceptedAnswer":{"@type":"Answer","text":"Oui, les taux de TVA marocains (20 %, 14 %, 10 %, 7 % et exonérations) sont pré-configurés et personnalisables par article ou par client."}},
+      {"@type":"Question","name":"L'e-invoice est-elle conforme à la réglementation ?","acceptedAnswer":{"@type":"Answer","text":"GoCRM produit des factures électroniques au format PDF/A-3 signé et structurées en XML, conformes aux exigences de la DGI marocaine."}}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html" class="brand" aria-label="Accueil GoCRM">
+          <img src="assets/logo.png" alt="Logo GoCRM" class="brand__logo" />
+          <div>
+            <div class="brand__name">Go<span class="accent">CRM</span></div>
+            <div class="brand__tag">Manage Grow Succeed</div>
+          </div>
+        </a>
+        <ul class="nav__menu" id="primary-menu">
+          <li class="nav__item">
+            <a href="produit.html" class="nav__link">Produit <span class="caret">▾</span></a>
+            <div class="nav__dropdown" role="menu">
+              <a href="produit.html"><strong>Vue d'ensemble</strong><span>Toute la plateforme</span></a>
+              <a href="produit-facturation.html"><strong>Facturation</strong><span>Devis, factures, e-invoice</span></a>
+              <a href="produit-inventaire.html"><strong>Inventaire</strong><span>Stocks &amp; dépôts</span></a>
+              <a href="produit-pos.html"><strong>Ventes &amp; POS</strong><span>Caisse omnicanale</span></a>
+              <a href="produit-affiliation.html"><strong>Affiliation</strong><span>Commissions &amp; referrals</span></a>
+              <a href="produit-portail-client.html"><strong>Portail client</strong><span>Tickets &amp; support</span></a>
+            </div>
+          </li>
+          <li class="nav__item"><a href="tarifs.html" class="nav__link">Tarifs</a></li>
+          <li class="nav__item"><a href="a-propos.html" class="nav__link">À propos</a></li>
+          <li class="nav__item"><a href="blog.html" class="nav__link">Blog</a></li>
+          <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+          <li class="nav__actions">
+            <a href="contact.html" class="btn btn--ghost">Se connecter</a>
+            <a href="contact.html?demo=1" class="btn btn--primary">Essai gratuit</a>
+          </li>
+        </ul>
+        <button class="nav__toggle" aria-label="Ouvrir le menu" aria-controls="primary-menu" aria-expanded="false"><span></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Accueil</a><span class="sep">/</span><a href="produit.html">Produit</a><span class="sep">/</span><span>Facturation</span></div>
+        <span class="eyebrow">Module Facturation</span>
+        <h1>Facturation et gestion des paiements</h1>
+        <p>Émettez devis, factures et notes de crédit en quelques secondes. Suivez les statuts en temps réel, relancez automatiquement les impayés et exportez en PDF ou CSV. Conforme à la TVA marocaine et à l'e-invoice.</p>
+        <div class="hero__cta">
+          <a href="contact.html?demo=1" class="btn btn--primary btn--lg">Demander une démo <span class="arrow">→</span></a>
+          <a href="tarifs.html" class="btn btn--outline-white btn--lg">Voir les tarifs</a>
+        </div>
+      </div>
+    </section>
+
+    <nav class="module-nav" aria-label="Modules">
+      <div class="container">
+        <ul>
+          <li><a href="produit.html">Vue d'ensemble</a></li>
+          <li><a href="produit-facturation.html" aria-current="page">Facturation</a></li>
+          <li><a href="produit-inventaire.html">Inventaire</a></li>
+          <li><a href="produit-pos.html">Ventes &amp; POS</a></li>
+          <li><a href="produit-affiliation.html">Affiliation</a></li>
+          <li><a href="produit-portail-client.html">Portail client</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- FEATURES -->
+    <section class="section">
+      <div class="container">
+        <div class="split">
+          <div>
+            <span class="eyebrow">Tout le cycle de facturation</span>
+            <h2>Devis, factures, notes de crédit et e-invoice</h2>
+            <p class="lead">GoCRM couvre l'ensemble du cycle de facturation, depuis le devis envoyé au client jusqu'à l'encaissement et la note de crédit éventuelle. Chaque document dispose d'un statut clair (brouillon, envoyé, payé, en retard, annulé) visible dans un tableau de bord unique.</p>
+            <ul class="feature-list">
+              <li><strong>Devis convertibles</strong> — transformez un devis en facture en un clic, sans ressaisir les lignes.</li>
+              <li><strong>Statuts automatiques</strong> — brouillon, envoyé, vu, payé partiellement, en retard, annulé.</li>
+              <li><strong>Notes de crédit</strong> — émettez des avoirs liés à une facture initiale avec traçabilité complète.</li>
+              <li><strong>E-invoice</strong> — factures électroniques PDF/A-3 signées et XML conformes à la DGI.</li>
+              <li><strong>Exports PDF &amp; CSV</strong> — pour vos clients, votre comptable ou votre auditeur.</li>
+              <li><strong>Multi-devise</strong> — MAD par défaut, avec conversion automatique pour vos clients étrangers.</li>
+            </ul>
+          </div>
+          <div class="split__media">
+            <div class="mock-card" style="background:#fff; border:1px solid var(--line); padding: var(--s-5);">
+              <div class="mock-card__head" style="margin-bottom:16px;">
+                <span style="font-weight:700; color:var(--navy); font-size:1.05rem;">Facture N° FAC-2026-0142</span>
+                <span class="tag">Payée</span>
+              </div>
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; font-size:0.9rem; color:var(--muted); margin-bottom:16px;">
+                <div><div style="font-size:0.78rem; text-transform:uppercase; color:var(--muted);">Client</div><div style="color:var(--navy); font-weight:600;">Atlas SARL</div></div>
+                <div><div style="font-size:0.78rem; text-transform:uppercase; color:var(--muted);">Échéance</div><div style="color:var(--navy); font-weight:600;">15/03/2026</div></div>
+              </div>
+              <div style="border-top:1px solid var(--line); padding-top:12px;">
+                <div style="display:flex; justify-content:space-between; padding:6px 0; font-size:0.93rem;"><span>Articles (x3)</span><span style="color:var(--navy); font-weight:600;">42 000 MAD</span></div>
+                <div style="display:flex; justify-content:space-between; padding:6px 0; font-size:0.93rem;"><span>Remise 5%</span><span style="color:var(--orange);">−2 100 MAD</span></div>
+                <div style="display:flex; justify-content:space-between; padding:6px 0; font-size:0.93rem;"><span>TVA 20%</span><span>7 980 MAD</span></div>
+                <div style="display:flex; justify-content:space-between; padding:12px 0 0; font-size:1.15rem; font-weight:800; color:var(--navy); border-top:2px solid var(--navy); margin-top:8px;"><span>Total TTC</span><span>47 880 MAD</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKFLOW -->
+    <section class="section section--grey">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Workflow</span>
+          <h2>De la commande à l'encaissement</h2>
+          <p>Un parcours pensé pour réduire les frictions et accélérer vos encaissements. Chaque étape est tracée et synchronisée avec les autres modules.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="card text-center">
+            <div class="card__icon" style="margin:0 auto var(--s-4);">1</div>
+            <h3>Devis</h3>
+            <p>Créez un devis à partir d'un modèle. Le client le reçoit par email et peut accepter en ligne.</p>
+          </div>
+          <div class="card text-center">
+            <div class="card__icon" style="margin:0 auto var(--s-4);">2</div>
+            <h3>Facture</h3>
+            <p>Conversion automatique dès acceptation du devis. Numérotation conforme, TVA calculée.</p>
+          </div>
+          <div class="card text-center">
+            <div class="card__icon" style="margin:0 auto var(--s-4);">3</div>
+            <h3>Suivi</h3>
+            <p>Statut mis à jour en temps réel : envoyée, vue, payée partiellement, en retard.</p>
+          </div>
+          <div class="card text-center">
+            <div class="card__icon" style="margin:0 auto var(--s-4);">4</div>
+            <h3>Relance</h3>
+            <p>Emails de relance programmés automatiquement selon l'ancienneté de l'impayé.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCAL COMPLIANCE -->
+    <section class="section">
+      <div class="container">
+        <div class="split">
+          <div class="split__media">
+            <h3 style="margin-bottom: var(--s-4);">Conformité TVA &amp; e-invoice Maroc</h3>
+            <ul class="feature-list">
+              <li>Taux de TVA marocains pré-configurés (20 %, 14 %, 10 %, 7 %)</li>
+              <li>Exonérations et régimes particuliers gérés par article</li>
+              <li>Numérotation chronologique des factures</li>
+              <li>Export PDF/A-3 signé + XML pour la DGI</li>
+              <li>Journal des ventes exportable au format FEC</li>
+              <li>Référence à l'identifiant fiscal de l'acheteur</li>
+            </ul>
+          </div>
+          <div>
+            <span class="eyebrow">Conformité locale</span>
+            <h2>Une facturation alignée sur le droit marocain</h2>
+            <p class="lead">GoCRM intègre dès la configuration les spécificités fiscales marocaines : taux de TVA multiples, identifiant fiscal obligatoire, mentions légales réglementaires et formats d'export compatibles avec les logiciels comptables locaux. Vous facturez sereinement, votre comptable reçoit des données propres.</p>
+            <p>Au-delà du Maroc, la plateforme supporte les exigences de la facturation électronique francophone (format PDF/A-3, signature électronique, structure XML lisible). Si vous travaillez avec des clients en Europe ou en Afrique de l'Ouest, vos factures restent conformes sans configuration supplémentaire.</p>
+            <div class="callout mt-4"><strong>Bon à savoir :</strong> les mises à jour réglementaires sont déployées automatiquement et gratuitement, sans intervention de votre côté.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACCOUNTING INTEGRATION -->
+    <section class="section section--grey">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Intégration comptable</span>
+          <h2>Une passerelle directe vers votre comptable</h2>
+          <p>Plus d'exports manuels ni de re-saisie. GoCRM génère automatiquement les écritures comptables et les transmet à votre logiciel.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card">
+            <div class="card__icon">📊</div>
+            <h3>Exports comptables</h3>
+            <p>Journal des ventes, journal des achats, grand livre, balance. Formats CSV, Excel et FEC pour une intégration immédiate dans tous les logiciels comptables marocains.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">🔗</div>
+            <h3>Synchronisation API</h3>
+            <p>Connectez GoCRM à votre logiciel comptable via API pour un transfert automatique des écritures, en temps réel ou en lot selon votre préférence.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">👥</div>
+            <h3>Accès comptable</h3>
+            <p>Créez un compte dédié pour votre cabinet comptable, avec accès en lecture seule aux factures, notes de crédit et exports. Pas de transfert de fichiers par email.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions fréquentes sur la facturation</h2>
+        </div>
+        <div class="faq">
+          <details class="faq__item">
+            <summary class="faq__q">GoCRM gère-t-il la TVA marocaine ?<span class="icon">+</span></summary>
+            <div class="faq__a">Oui. Les quatre taux de TVA marocains (20 %, 14 %, 10 %, 7 %) ainsi que les exonérations sont pré-configurés et personnalisables par article, par client ou par opération. Les mentions légales obligatoires sont automatiquement intégrées à chaque facture.</div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">L'e-invoice est-elle conforme à la réglementation ?<span class="icon">+</span></summary>
+            <div class="faq__a">GoCRM produit des factures électroniques au format PDF/A-3 signé et structurées en XML, conformes aux exigences de la DGI marocaine. La signature électronique et les horodatages sont gérés automatiquement.</div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Puis-je automatiser les relances d'impayés ?<span class="icon">+</span></summary>
+            <div class="faq__a">Oui. Vous définissez un scénario de relance (J+3, J+10, J+15 après échéance), avec modèles d'emails personnalisables. Les relances partent automatiquement et chaque action est tracée dans l'historique client.</div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Peut-on facturer en devise étrangère ?<span class="icon">+</span></summary>
+            <div class="faq__a">Oui, GoCRM supporte la multi-devise avec conversion automatique basée sur les taux de la Bank Al-Maghrib. La facture affiche le montant en devise étrangère et son équivalent en MAD, conformément aux exigences fiscales.</div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Les données sont-elles conservées en cas de résiliation ?<span class="icon">+</span></summary>
+            <div class="faq__a">Vos factures restent accessibles pendant 10 ans, conformément aux obligations comptables. En cas de résiliation, vous pouvez exporter l'intégralité de vos documents au format PDF et CSV avant la clôture du compte.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Automatisez votre facturation dès aujourd'hui</h2>
+          <p>Émettez votre première facture conforme en moins de 5 minutes. Essai gratuit de 14 jours, sans carte bancaire.</p>
+          <div class="hero__cta">
+            <a href="contact.html?demo=1" class="btn btn--primary btn--lg">Démarrer l'essai <span class="arrow">→</span></a>
+            <a href="produit-inventaire.html" class="btn btn--outline-white btn--lg">Module suivant : Inventaire</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" aria-label="Accueil GoCRM">
+            <img src="assets/logo.png" alt="Logo GoCRM" class="brand__logo" />
+            <div>
+              <div class="brand__name">Go<span class="accent">CRM</span></div>
+              <div class="brand__tag">Manage Grow Succeed</div>
+            </div>
+          </a>
+          <p>La plateforme CRM &amp; ERP tout-en-un pour PME, TPE et freelances francophones. Centralisez, automatisez, grandissez.</p>
+          <div class="social" aria-label="Réseaux sociaux">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Produit</h4>
+          <ul>
+            <li><a href="produit.html">Vue d'ensemble</a></li>
+            <li><a href="produit-facturation.html">Facturation</a></li>
+            <li><a href="produit-inventaire.html">Inventaire</a></li>
+            <li><a href="produit-pos.html">Ventes &amp; POS</a></li>
+            <li><a href="produit-affiliation.html">Affiliation</a></li>
+            <li><a href="produit-portail-client.html">Portail client</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Entreprise</h4>
+          <ul>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="tarifs.html">Tarifs</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html?demo=1">Demander une démo</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>Casablanca, Maroc</li>
+            <li><a href="mailto:contact@gocrm.ma">contact@gocrm.ma</a></li>
+            <li><a href="tel:+212522000000">+212 5 22 00 00 00</a></li>
+            <li>Lun – Sam, 9h – 19h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> GoCRM. Tous droits réservés.</span>
+        <span><a href="#" style="color:#8E9AB8;">Mentions légales</a> · <a href="#" style="color:#8E9AB8;">Confidentialité</a> · <a href="#" style="color:#8E9AB8;">CGV</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

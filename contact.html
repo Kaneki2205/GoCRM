@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Demander une démo GoCRM</title>
+  <meta name="description" content="Contactez l'équipe GoCRM : démo gratuite, information produit, support client. Réponse sous 24h ouvrées." />
+  <meta name="keywords" content="contact GoCRM, démo CRM, essai gratuit, support GoCRM" />
+  <link rel="canonical" href="https://gocrm.ma/contact.html" />
+  <meta property="og:title" content="Contact - Demander une démo GoCRM" />
+  <meta property="og:description" content="Parlez à notre équipe, demandez une démo personnalisée ou un essai gratuit de 14 jours." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html" class="brand" aria-label="Accueil GoCRM">
+          <img src="assets/logo.png" alt="Logo GoCRM" class="brand__logo" />
+          <div>
+            <div class="brand__name">Go<span class="accent">CRM</span></div>
+            <div class="brand__tag">Manage Grow Succeed</div>
+          </div>
+        </a>
+        <ul class="nav__menu" id="primary-menu">
+          <li class="nav__item">
+            <a href="produit.html" class="nav__link">Produit <span class="caret">▾</span></a>
+            <div class="nav__dropdown" role="menu">
+              <a href="produit.html"><strong>Vue d'ensemble</strong><span>Toute la plateforme</span></a>
+              <a href="produit-facturation.html"><strong>Facturation</strong><span>Devis, factures, e-invoice</span></a>
+              <a href="produit-inventaire.html"><strong>Inventaire</strong><span>Stocks &amp; dépôts</span></a>
+              <a href="produit-pos.html"><strong>Ventes &amp; POS</strong><span>Caisse omnicanale</span></a>
+              <a href="produit-affiliation.html"><strong>Affiliation</strong><span>Commissions &amp; referrals</span></a>
+              <a href="produit-portail-client.html"><strong>Portail client</strong><span>Tickets &amp; support</span></a>
+            </div>
+          </li>
+          <li class="nav__item"><a href="tarifs.html" class="nav__link">Tarifs</a></li>
+          <li class="nav__item"><a href="a-propos.html" class="nav__link">À propos</a></li>
+          <li class="nav__item"><a href="blog.html" class="nav__link">Blog</a></li>
+          <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+          <li class="nav__actions">
+            <a href="contact.html" class="btn btn--ghost">Se connecter</a>
+            <a href="contact.html?demo=1" class="btn btn--primary">Essai gratuit</a>
+          </li>
+        </ul>
+        <button class="nav__toggle" aria-label="Ouvrir le menu" aria-controls="primary-menu" aria-expanded="false"><span></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Accueil</a><span class="sep">/</span><span>Contact</span></div>
+        <span class="eyebrow">Parlons de votre projet</span>
+        <h1>Contactez l'équipe GoCRM</h1>
+        <p>Une question produit, une demande de démo personnalisée ou un essai gratuit ? Remplissez le formulaire ci-dessous, notre équipe vous répond sous 24h ouvrées.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM + INFO -->
+    <section class="section">
+      <div class="container">
+        <div style="display:grid; grid-template-columns: 1.4fr 1fr; gap: var(--s-7);">
+
+          <!-- FORM -->
+          <div>
+            <h2 style="margin-bottom: var(--s-4);">Demander une démo gratuite</h2>
+            <p style="color:var(--muted); margin-bottom: var(--s-5);">Tous les champs marqués d'un astérisque (*) sont obligatoires. Vos données ne sont jamais partagées avec des tiers.</p>
+
+            <form data-handler action="#" method="post" id="contact-form">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="nom">Nom complet <span class="req">*</span></label>
+                  <input type="text" id="nom" name="nom" placeholder="Ex. Karim Alaoui" required />
+                </div>
+                <div class="field">
+                  <label for="email">Email professionnel <span class="req">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="vous@entreprise.ma" required />
+                </div>
+                <div class="field">
+                  <label for="telephone">Téléphone</label>
+                  <input type="tel" id="telephone" name="telephone" placeholder="+212 6 00 00 00 00" />
+                </div>
+                <div class="field">
+                  <label for="entreprise">Entreprise <span class="req">*</span></label>
+                  <input type="text" id="entreprise" name="entreprise" placeholder="Nom de votre société" required />
+                </div>
+                <div class="field">
+                  <label for="taille">Taille d'entreprise</label>
+                  <select id="taille" name="taille">
+                    <option value="">— Sélectionnez —</option>
+                    <option value="freelance">Freelance / indépendant</option>
+                    <option value="tpe">TPE (1-10 employés)</option>
+                    <option value="pme">PME (11-50 employés)</option>
+                    <option value="eti">ETI (51-250 employés)</option>
+                    <option value="groupe">Groupe (+250 employés)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="sujet">Sujet <span class="req">*</span></label>
+                  <select id="sujet" name="sujet" required>
+                    <option value="">— Sélectionnez —</option>
+                    <option value="demo">Demander une démo personnalisée</option>
+                    <option value="essai">Essai gratuit 14 jours</option>
+                    <option value="tarifs">Question sur les tarifs</option>
+                    <option value="produit">Information produit</option>
+                    <option value="partenariat">Partenariat / intégration</option>
+                    <option value="support">Support client</option>
+                    <option value="autre">Autre</option>
+                  </select>
+                </div>
+                <div class="field field--full">
+                  <label for="message">Votre message <span class="req">*</span></label>
+                  <textarea id="message" name="message" placeholder="Décrivez votre besoin, votre activité et ce que vous recherchez. Plus vous nous en dites, plus notre réponse sera précise." required></textarea>
+                </div>
+                <div class="field field--full">
+                  <label style="display:flex; align-items:flex-start; gap:10px; cursor:pointer; font-weight:400;">
+                    <input type="checkbox" id="consent" name="consent" required style="margin-top:4px; width:auto;" />
+                    <span style="font-size:0.88rem; color:var(--muted);">J'accepte que GoCRM traite mes données pour répondre à ma demande, conformément à la <a href="#">politique de confidentialité</a> et à la loi 09-08. <span class="req">*</span></span>
+                  </label>
+                </div>
+                <div class="field field--full">
+                  <button type="submit" class="btn btn--primary btn--lg">Envoyer ma demande <span class="arrow">→</span></button>
+                  <p class="form-note">Réponse garantie sous 24h ouvrées. Pour les demandes urgentes, appelez le +212 5 22 00 00 00.</p>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- INFO -->
+          <aside>
+            <div class="card mb-4">
+              <h3 style="margin-bottom: var(--s-4);">Coordonnées</h3>
+              <ul style="display:flex; flex-direction:column; gap: var(--s-4);">
+                <li style="display:flex; gap:14px; align-items:flex-start;">
+                  <div class="trust__icon" style="width:36px; height:36px; flex-shrink:0;">📍</div>
+                  <div>
+                    <strong style="display:block; color:var(--navy); font-size:0.92rem; margin-bottom:4px;">Adresse</strong>
+                    <span style="color:var(--muted); font-size:0.9rem;">12 rue des Entrepreneurs<br/>Quartier Casablanca Finance City<br/>20000 Casablanca, Maroc</span>
+                  </div>
+                </li>
+                <li style="display:flex; gap:14px; align-items:flex-start;">
+                  <div class="trust__icon" style="width:36px; height:36px; flex-shrink:0;">✉</div>
+                  <div>
+                    <strong style="display:block; color:var(--navy); font-size:0.92rem; margin-bottom:4px;">Email</strong>
+                    <a href="mailto:contact@gocrm.ma" style="font-size:0.9rem;">contact@gocrm.ma</a><br/>
+                    <a href="mailto:support@gocrm.ma" style="font-size:0.9rem;">support@gocrm.ma</a>
+                  </div>
+                </li>
+                <li style="display:flex; gap:14px; align-items:flex-start;">
+                  <div class="trust__icon" style="width:36px; height:36px; flex-shrink:0;">📞</div>
+                  <div>
+                    <strong style="display:block; color:var(--navy); font-size:0.92rem; margin-bottom:4px;">Téléphone</strong>
+                    <a href="tel:+212522000000" style="font-size:0.9rem;">+212 5 22 00 00 00</a><br/>
+                    <span style="color:var(--muted); font-size:0.85rem;">Lun – Sam, 9h – 19h (GMT+1)</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card mb-4" style="background:var(--off-white);">
+              <h3 style="margin-bottom: var(--s-3);">Délais de réponse</h3>
+              <ul style="display:flex; flex-direction:column; gap:8px; font-size:0.9rem;">
+                <li style="display:flex; justify-content:space-between;"><span>Démo personnalisée</span><strong style="color:var(--orange);">&lt; 24h</strong></li>
+                <li style="display:flex; justify-content:space-between;"><span>Essai gratuit</span><strong style="color:var(--orange);">Immédiat</strong></li>
+                <li style="display:flex; justify-content:space-between;"><span>Question tarifaire</span><strong style="color:var(--orange);">&lt; 24h</strong></li>
+                <li style="display:flex; justify-content:space-between;"><span>Support client</span><strong style="color:var(--orange);">&lt; 4h</strong></li>
+              </ul>
+            </div>
+
+            <div class="card" style="background:var(--navy); color:#fff;">
+              <h3 style="color:#fff; margin-bottom: var(--s-3);">Préférez-vous être rappelé ?</h3>
+              <p style="color:#C5CDE0; font-size:0.92rem; margin-bottom: var(--s-4);">Laissez-nous votre numéro, un conseiller vous appelle au créneau de votre choix.</p>
+              <form data-handler style="display:flex; flex-direction:column; gap:10px;">
+                <input type="tel" name="rappel_tel" placeholder="+212 6 00 00 00 00" required style="font-family:inherit; padding:12px 14px; border-radius:var(--radius-sm); border:1px solid rgba(255,255,255,0.2); background:rgba(255,255,255,0.06); color:#fff;" />
+                <select name="rappel_creneau" style="font-family:inherit; padding:12px 14px; border-radius:var(--radius-sm); border:1px solid rgba(255,255,255,0.2); background:rgba(255,255,255,0.06); color:#fff;">
+                  <option value="" style="color:#000;">— Créneau souhaité —</option>
+                  <option value="matin" style="color:#000;">Matin (9h-12h)</option>
+                  <option value="midi" style="color:#000;">Début d'après-midi (14h-16h)</option>
+                  <option value="soir" style="color:#000;">Fin d'après-midi (16h-19h)</option>
+                </select>
+                <button type="submit" class="btn btn--white btn--block">Être rappelé</button>
+              </form>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP-LIKE BANNER -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div style="background:var(--navy); border-radius:var(--radius-lg); padding: var(--s-7); color:#fff; position:relative; overflow:hidden;">
+          <div style="position:absolute; right:-80px; top:-80px; width:300px; height:300px; background:radial-gradient(circle, rgba(253,83,32,0.35), transparent 60%);"></div>
+          <div style="position:relative; z-index:1; display:grid; grid-template-columns: 1fr 1fr; gap: var(--s-6); align-items:center;">
+            <div>
+              <span class="eyebrow" style="color:var(--orange);">Nous situer</span>
+              <h2 style="color:#fff; margin-bottom: var(--s-3);">Casablanca Finance City</h2>
+              <p style="color:#C5CDE0; margin-bottom:0;">Notre bureau est situé au cœur du quartier d'affaires de Casablanca, accessible en transport en commun et avec parking visiteur. Pour une rencontre physique, merci de prendre rendez-vous au préalable.</p>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+              <div style="background:rgba(255,255,255,0.06); padding:18px; border-radius:var(--radius-sm); border:1px solid rgba(255,255,255,0.1);">
+                <div style="font-size:0.78rem; color:#8E9AB8; text-transform:uppercase; letter-spacing:0.1em;">Bureau</div>
+                <div style="font-weight:700; color:#fff; font-size:1.1rem; margin-top:4px;">Casablanca</div>
+              </div>
+              <div style="background:rgba(255,255,255,0.06); padding:18px; border-radius:var(--radius-sm); border:1px solid rgba(255,255,255,0.1);">
+                <div style="font-size:0.78rem; color:#8E9AB8; text-transform:uppercase; letter-spacing:0.1em;">Fuseau</div>
+                <div style="font-weight:700; color:#fff; font-size:1.1rem; margin-top:4px;">GMT+1</div>
+              </div>
+              <div style="background:rgba(255,255,255,0.06); padding:18px; border-radius:var(--radius-sm); border:1px solid rgba(255,255,255,0.1);">
+                <div style="font-size:0.78rem; color:#8E9AB8; text-transform:uppercase; letter-spacing:0.1em;">Parking</div>
+                <div style="font-weight:700; color:#fff; font-size:1.1rem; margin-top:4px;">Visiteur</div>
+              </div>
+              <div style="background:rgba(255,255,255,0.06); padding:18px; border-radius:var(--radius-sm); border:1px solid rgba(255,255,255,0.1);">
+                <div style="font-size:0.78rem; color:#8E9AB8; text-transform:uppercase; letter-spacing:0.1em;">Accès</div>
+                <div style="font-weight:700; color:#fff; font-size:1.1rem; margin-top:4px;">Tramway T1</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--grey">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FAQ contact</span>
+          <h2>Avant de nous écrire</h2>
+        </div>
+        <div class="faq">
+          <details class="faq__item">
+            <summary class="faq__q">Combien de temps avant une réponse ?<span class="icon">+</span></summary>
+            <div class="faq__a">Notre équipe répond sous 24h ouvrées à toute demande envoyée via ce formulaire. Pour les demandes de support client existantes, le délai est ramené à 4h. En cas d'urgence, appelez directement le +212 5 22 00 00 00.</div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Puis-je tester GoCRM avant de payer ?<span class="icon">+</span></summary>
+            <div class="faq__a">Oui. L'essai gratuit de 14 jours est accessible immédiatement, sans carte bancaire. Sélectionnez « Essai gratuit 14 jours » dans le champ Sujet du formulaire, et vous recevrez vos identifiants par email dans les minutes qui suivent.</div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Proposez-vous des démos en présentiel ?<span class="icon">+</span></summary>
+            <div class="faq__a">Oui, pour les PME de plus de 20 employés ou pour les groupes, nous organisons des démos sur site à Casablanca, Rabat et Marrakech. Pour les autres villes, une démo visioconférence est proposée en première étape, avec possibilité de déplacement si le projet est confirmé.</div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Comment devenir partenaire ou intégrateur ?<span class="icon">+</span></summary>
+            <div class="faq__a">Sélectionnez « Partenariat / intégration » dans le champ Sujet du formulaire. Notre équipe partenariat vous recontactera pour échanger sur votre activité, vos références clients et les modalités du programme partenaire GoCRM.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" aria-label="Accueil GoCRM">
+            <img src="assets/logo.png" alt="Logo GoCRM" class="brand__logo" />
+            <div>
+              <div class="brand__name">Go<span class="accent">CRM</span></div>
+              <div class="brand__tag">Manage Grow Succeed</div>
+            </div>
+          </a>
+          <p>La plateforme CRM &amp; ERP tout-en-un pour PME, TPE et freelances francophones. Centralisez, automatisez, grandissez.</p>
+          <div class="social" aria-label="Réseaux sociaux">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Produit</h4>
+          <ul>
+            <li><a href="produit.html">Vue d'ensemble</a></li>
+            <li><a href="produit-facturation.html">Facturation</a></li>
+            <li><a href="produit-inventaire.html">Inventaire</a></li>
+            <li><a href="produit-pos.html">Ventes &amp; POS</a></li>
+            <li><a href="produit-affiliation.html">Affiliation</a></li>
+            <li><a href="produit-portail-client.html">Portail client</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Entreprise</h4>
+          <ul>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="tarifs.html">Tarifs</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html?demo=1">Demander une démo</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>Casablanca, Maroc</li>
+            <li><a href="mailto:contact@gocrm.ma">contact@gocrm.ma</a></li>
+            <li><a href="tel:+212522000000">+212 5 22 00 00 00</a></li>
+            <li>Lun – Sam, 9h – 19h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> GoCRM. Tous droits réservés.</span>
+        <span><a href="#" style="color:#8E9AB8;">Mentions légales</a> · <a href="#" style="color:#8E9AB8;">Confidentialité</a> · <a href="#" style="color:#8E9AB8;">CGV</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
