@@ -7,6 +7,9 @@ Contents
 - Assets: `assets/` (images and other static files)
 - Styles and scripts: `style.css`, `script.js`
 
+LIVE VIEW :
+
+
 View locally
 
 1. Open `index.html` in your browser directly, or run a simple static server in the repository root:
