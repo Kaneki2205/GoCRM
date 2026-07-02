@@ -502,7 +502,8 @@ strong { color: var(--navy); font-weight: 700; }
   overflow: hidden;
   transition: max-height var(--transition), padding var(--transition);
 }
-.faq__item[open] .faq__a { padding: 18px 20px 18px 56px; max-height: 1000px; }
+.faq__item[open] .faq__a { padding: 18px 20px 18px 56px; max-height: 999px; }
+
 
 /* ---------- 15. Footer ---------- */
 .site-footer {
